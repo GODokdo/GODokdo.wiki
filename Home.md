@@ -37,7 +37,7 @@ The response a JSON array. Each element of the array of objects (each object is 
 
 Property                  | Type          | Description
 --------------------------|---------------|-------------
-`list`                    | array         | Return current status (general, drinking, exercise)
+`list`                    | array         | 문서 목록
 `list` - `no`             | integer       | 문서 번호 (705, 706...)
 `list` - `title`          | string        | 문서의 제목
 `list` - `url`            | string        | 문서가 수집된 주소 (웹사이트에서 수집된 문서가 아닐 경우 Null을 반환)
@@ -46,6 +46,34 @@ Property                  | Type          | Description
 `list` - `status`         | string        | 현재 처리 상태
 `list` - `crawling`       | integer       | 자동으로 수집된 문서 표시 (0 혹은 1)
 `count`                   | integer       | 읽을 수 있는 전체 문서의 개수
+
+Example:
+
+```json
+{
+    "list": [
+        {
+            "no": 1131,
+            "title": "twitter.com - 트위터",
+            "url": "http://twitter.com/share?url....",
+            "created_time": 2020-11-29 11:12:39,
+            "errors": "101, 202",
+            "status": "verified",
+            "crawling": 1
+        },
+        {
+            "no": 1132,
+            "title": "twitter.com - 트위터",
+            "url": "http://twitter.com/share?url....",
+            "created_time": 2020-11-29 11:12:39,
+            "errors": "101, 202",
+            "status": "verified",
+            "crawling": 1
+        }
+    ],
+    "count": 421
+}
+```
 
 ## 문서 등록 ##
 
@@ -88,4 +116,5 @@ Property                  | Type          | Description
 `list` - `status`         | string        | 현재 처리 상태
 `list` - `crawling`       | integer       | 자동으로 수집된 문서 표시 (0 혹은 1)
 `count`                   | integer       | 읽을 수 있는 전체 문서의 개수
+
 
