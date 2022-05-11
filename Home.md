@@ -1,7 +1,7 @@
 # Table of Contents #
-1. Authentication
-   1. [Login](#login)
-   1. [Login](#login)
+1. 문서 관리
+   1. [문서 목록 불러오기](#문서-목록-불러오기)
+   1. [문서 등록](#문서-등록)
 
 # 문서 관리 #
 
@@ -47,10 +47,10 @@ POST /document?state=labeled
 
 HTTP Status code                  | Scenario
 ----------------------------------|---------------------
-200                               | 문서 읽기에 문제가 없음
+200                               | 성공
 500                               | 예기치 못한 서버 에러 발생
 
-The response a JSON array. Each element of the array of objects (each object is the information relative to a peer) containing the following fields
+The response a JSON array. Each element of the array of objects containing the following fields
 
 Property                  | Type          | Description
 --------------------------|---------------|-------------
@@ -120,7 +120,7 @@ HTTP Status code                  | Scenario
 200                               | 문서 읽기에 문제가 없음
 500                               | 예기치 못한 서버 에러 발생
 
-The response a JSON array. Each element of the array of objects (each object is the information relative to a peer) containing the following fields
+The response a JSON array. Each element of the array of objects containing the following fields
 
 Property                  | Type          | Description
 --------------------------|---------------|-------------
