@@ -9,10 +9,10 @@
 문서는 총 4개의 상태를 가지고 있습니다.
 1. `registered`
     - 이미지나 URL을 등록했을 때 초기 상태입니다.
-    - 서버는 문서의 이미지나 URL로부터 텍스트를 추출하고 다음 state 로 변경시킵니다.
+    - 서버는 문서의 이미지나 URL로부터 텍스트를 추출하고 다음 status 로 변경시킵니다.
 1. `collected`
     - 문서의 Text는 모두 읽었지만 아직 에러 검출이 진행되지 않은 상태입니다.
-    - 서버는 이 문서에 대해 표기 오류 검출을 진행하고 다음 state로 변경시킵니다.
+    - 서버는 이 문서에 대해 표기 오류 검출을 진행하고 다음 status 로 변경시킵니다.
 1. `labeled`
     - 문서에 대해 표기 오류를 검출한 상태입니다.
     - 해당 문서에는 표기 오류가 없을 수도 있습니다.
@@ -32,7 +32,7 @@ Name: `document`
 
 Parameter              | Type     | Description
 -----------------------|----------|------------
-`state` _optional_     | string   | 문서의 처리 상태
+`status` _optional_     | string   | 문서의 처리 상태
 `error` _optional_     | integer  | 특정 에러를 가진 문서 목록만 출력
 `limit` _optional_     | integer  | 한번에 읽어올 문서 개수
 `page`  _optional_     | integer  | 페이지
@@ -40,7 +40,7 @@ Parameter              | Type     | Description
 Example:
 
 ```http
-POST /document?state=labeled
+POST /document?status=labeled
 ```
 
 **Returns:**
@@ -102,7 +102,7 @@ Name: `document`
 
 Parameter              | Type     | Description
 -----------------------|----------|------------
-`state` _optional_     | string   | 문서의 처리 상태
+`status` _optional_     | string   | 문서의 처리 상태
 `error` _optional_     | integer  | 특정 에러를 가진 문서 목록만 출력
 `limit` _optional_     | integer  | 한번에 읽어올 문서 개수
 `page`  _optional_     | integer  | 페이지
@@ -110,7 +110,7 @@ Parameter              | Type     | Description
 Example:
 
 ```http
-POST /document?state=labeled
+POST /document?status=labeled
 ```
 
 **Returns:**
